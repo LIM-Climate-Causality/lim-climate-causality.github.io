@@ -1966,3 +1966,28 @@ The following objects are masked from ‘package:base’:
  1 file changed, 6 insertions(+), 5 deletions(-)
 To github.com:LIM-Climate-Causality/lim-climate-causality.github.io.git
    b79cf4f..91ee341  main -> main
+Script started at: Sun  6 Dec 23:00:01 CET 2026
+From github.com:LIM-Climate-Causality/lim-climate-causality.github.io
+   96e1768..4911760  gh-pages   -> origin/gh-pages
+Already up to date.
+Using Rscript at: /usr/bin/Rscript
+[1] "/home/floer/R/x86_64-pc-linux-gnu-library/4.5"
+[2] "/usr/local/lib/R/site-library"                
+[3] "/usr/lib/R/site-library"                      
+[4] "/usr/lib/R/library"                           
+R version 4.5.3 (2026-03-11) 
+
+Attaching package: ‘dplyr’
+
+The following objects are masked from ‘package:stats’:
+
+    filter, lag
+
+The following objects are masked from ‘package:base’:
+
+    intersect, setdiff, setequal, union
+
+[main 717602f] Weekly publications update: 2026-12-06 23:00:10
+ 1 file changed, 7 insertions(+), 5 deletions(-)
+To github.com:LIM-Climate-Causality/lim-climate-causality.github.io.git
+   fb75968..717602f  main -> main
