@@ -2,10 +2,12 @@
 "Bias Adjustment and the Question of Usable Climate Information: Methodological Assumptions and Value Judgments","**FR Spuler**, JB Wessel, J Jebeile, J Zscheischler, TG Shepherd","Bulletin of the American Meteorological Society",2026
 "State of wildfires 2025–2026","C Burton, F Di Giuseppe, MW Jones, DI Kelley, MLF Barbosa, J McNorton, ...","Earth System Science Data Discussions",2026
 "Targeted weather regimes identify circulation patterns behind Western European summer heat extremes and trends","J Carvalho Oliveira, **F Spuler**, **M Kretschmer**","Environmental Research Letters",2026
+"Probabilistic AI models outperform numerical weather prediction models on record breaking heat extremes","JB Wessel, **F Spuler**, CAT Ferro, **M Kretschmer**, **S Sippel**","arXiv preprint arXiv:",2026
+"Confirming the substantial contribution of ozone-depleting halocarbon emissions to global warming during the second half of the 20th century","**M Friedel**, G Chiodo, K Weber, LM Polvani, JS Daniel, NL Abraham, ...","npj Climate and Atmospheric Science",2026
 "Forced component estimation statistical method intercomparison project (ForceSMIP)","RCJ Wills, C Deser, KA McKinnon, A Phillips, S Po-Chedley, **S Sippel**, ...","Journal of Climate",2026
 "Inequality in human development amplifies climate-related disaster risk","K Teber, **S Sippel**, M Krause, J Zscheischler, MD Mahecha","Nature Communications",2026
-"Considerable yet contrasting regional imprint of circulation change on summer temperature trends across the Northern hemisphere mid-latitudes","**P Pfleiderer**, A Merrifield, **I Dunkl**, H Durand, E Cariou, J Cattiaux, ...","Weather and Climate Dynamics",2026
 "Approaches, challenges and applications of climate change impact attribution","S Undorf, A Dimitrova, LJ Harrington, GC Hegerl, A Jézéquel, J Kimutai, ...","Nature Reviews Earth & Environment",2026
+"Considerable yet contrasting regional imprint of circulation change on summer temperature trends across the Northern hemisphere mid-latitudes","**P Pfleiderer**, A Merrifield, **I Dunkl**, H Durand, E Cariou, J Cattiaux, ...","Weather and Climate Dynamics",2026
 "European summer drying largely driven by atmospheric circulation changes since the 1980s","**I Dunkl**, A Bastos, **S Sippel**","Nature Geoscience",2026
 "Uncertain dynamic response of mid-latitude winter precipitation","L Gu, DL Schumacher, **S Sippel**, EM Fischer, **I Dunkl**, R Noyelle, J Singh, ...","Nature",2026
 "Accelerated north–east shift of the global green wave trajectory","MD Mahecha, G Kraemer, M Reinhardt, D Montero, F Gans, A Bastos, ...","Proceedings of the National Academy of Sciences",2026
@@ -41,11 +43,12 @@
 "The impact of aerosol forcing on the statistical attribution of heatwaves","**F Kraulich**, **P Pfleiderer**, **S Sippel**","Weather and Climate Extremes",2025
 "Forced Component Estimation Statistical Method Intercomparison Project (ForceSMIP)","RCJ Wills, C Deser, KA McKinnon, A Phillips, S Po-Chedley, **S Sippel**, ...","ESS Open Archive",2025
 "Cold-air outbreaks in the continental US: Connections with stratospheric variations","L Agel, J Cohen, M Barlow, K Pfeiffer, J Francis, CI Garfinkel, ...","Science Advances",2025
-"On the link between weather regimes and energy shortfall during winter for 28 European countries","E Rouges, **M Kretschmer**, TG Shepherd","Meteorological Applications",2025
 "Explaining and predicting the Southern Hemisphere eddy-driven jet","**J Mindlin**, TG Shepherd, M Osman, CS Vera, **M Kretschmer**","Proceedings of the National Academy of Sciences",2025
+"On the link between weather regimes and energy shortfall during winter for 28 European countries","E Rouges, **M Kretschmer**, TG Shepherd","Meteorological Applications",2025
 "Estimating the contribution of Arctic sea-ice loss to central Asia temperature anomalies: the case of winter 2020/2021","LR Cosford, R Ghosh, **M Kretschmer**, C Oatley, TG Shepherd","Environmental Research Letters",2025
 "Quantifying the state-dependent causal effect of Barents–Kara Sea ice loss on the stratospheric polar vortex in a large ensemble simulation","X Shen, **M Kretschmer**, TG Shepherd","Climate Dynamics",2025
 "Balancing Earth science careers in an unequal world","N Testani, LM Cappelletti, LB Díaz, C Prudente, V Rabanal, **J Mindlin**, ...","Communications Earth & Environment",2025
+"Evaluating Interpretable Methods via Geometric Alignment of Functional Distortions","A Hedström, **PL Bommer**, TF Burns, S Lapuschkin, W Samek, ...","Transactions on Machine Learning Research",2025
 "Reversal of the impact chain for actionable climate information","**P Pfleiderer**, TL Frölicher, CM Kropf, RD Lamboll, Q Lejeune, ...","Nature Geoscience",2025
 "An interpretable latent space reveals changing dynamics of European heatwaves","T Happé, J Wijnands, P Scussolini, **P Pfleiderer**, D Coumou","arXiv preprint arXiv:",2025
 "MERCURY: A fast and versatile multi‐resolution based global emulator of compound climate hazards","S Nath, J Carreau, K Kornhuber, **P Pfleiderer**, CF Schleussner, P Naveau","Journal of Advances in Modeling Earth Systems",2025
@@ -102,8 +105,8 @@
 "Artificial intelligence for prediction of climate extremes: State of the art, challenges and future perspectives","S Materia, LP García, C van Straaten, A Mamalakis, L Cavicchia, ...","arXiv preprint arXiv:",2023
 "Seasonal seed scenario planning: co-design of a generic framework for matching seed supply and demand using seasonal climate forecasts","J Steinke, B Ortiz-Crespo, J van Etten, GD Borman, M Hassena, ...","Climate Services",2023
 "An extreme cold Central European winter such as 1963 is unlikely but still possible despite climate change","**S Sippel**, C Barnes, C Cadiou, E Fischer, S Kew, **M Kretschmer**, S Philip, ...","EGUsphere",2023
-"RMM-VAE: a machine learning method for identifying probabilistic weather regimes targeted to a local-scale impact variable","**FR Spuler**, **M Kretschmer**, Y Kovalchuk, MA Balmaseda, TG Shepherd","https://www. climatechange. ai/papers/neurips",2023
 "Evaluation of explainable AI solutions in climate science","P Bommer, **M Kretschmer**, A Hedstroem, D Bareeva, MMC Hoehne","EGU General Assembly Conference Abstracts, EGU-",2023
+"RMM-VAE: a machine learning method for identifying probabilistic weather regimes targeted to a local-scale impact variable","**FR Spuler**, **M Kretschmer**, Y Kovalchuk, MA Balmaseda, TG Shepherd","https://www. climatechange. ai/papers/neurips",2023
 "Assembling the climate story: use of storyline approaches in climate‐related science","E Baulenas, G Versteeg, M Terrado, **J Mindlin**, D Bojovic","Global Challenges",2023
 "Plausible drying and wetting scenarios for summer in southeastern South America","**J Mindlin**, CS Vera, TG Shepherd, M Osman","Journal of Climate",2023
 "Attributing Extreme Weather Events and Mean Climate Change using Dynamical and Event Storylines","L van Garderen, F Feser, **J Mindlin**, T Shepherd","EGU General Assembly Conference Abstracts, EGU-",2023
@@ -224,6 +227,7 @@
 "Reverse engineering model structures for soil and ecosystem respiration: The potential of gene expression programming","I Ilie, P Dittrich, N Carvalhais, M Jung, A Heinemeyer, M Migliavacca, ...","Geoscientific Model Development",2017
 "Climate extremes and their impact on ecosystem-atmosphere interactions","SD Sippel","ETH Zurich",2017
 "Early prediction of extreme stratospheric polar vortex states based on causal precursors","**M Kretschmer**, J Runge, D Coumou","Geophysical research letters",2017
+"Subseasonal variations of wintertime North Pacific evaporation, cold air surges, and water vapor transport","X Ren, XQ Yang, H Hu","Journal of Climate",2017
 "Disentangling Causal Pathways of the Stratospheric Polar Vortex: A Machine Learning Approach","**M Kretschmer**","Universität Potsdam",2017
 "In the observational record half a degree matters","CF Schleussner, **P Pfleiderer**, EM Fischer","Nature Climate Change",2017
 "Ecosystem impacts of climate extremes crucially depend on the timing","**S Sippel**, J Zscheischler, M Reichstein","Proceedings of the National Academy of Sciences",2016
