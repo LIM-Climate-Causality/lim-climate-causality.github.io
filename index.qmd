@@ -9,7 +9,12 @@ format:
       - text: <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
     anchor-sections: false
     css: [theme.css, index.css]
-
+listing:
+  id: news-listing
+  contents: images/news
+  sort: "date desc"
+  max-items: 3
+  type: grid
 ---
 
 ---
@@ -19,6 +24,13 @@ format:
 ## About {#about}
 
 We are a group of climate scientists at Leipzig University in Germany. The motivation of our research is to explain and attribute climate risks, and to reduce uncertainties in regional predictions and projections of extreme weather and climate events. This effort requires an improved causal understanding of the physical drivers and consequences of extreme events. Our research includes several sub-aspects:
+
+---
+
+## News {#news}
+
+::: {#news-listing}
+:::
 
 ---
 
