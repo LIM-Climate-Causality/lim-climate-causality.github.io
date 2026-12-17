@@ -15,7 +15,9 @@
     margin: 0;
     padding: 0;
 
-    margin-bottom: 20px; /* Adjust this value to reduce space below the image */
+    /* 20px gap; minus 20vh because top: -20vh shifts the image only visually
+       and would otherwise leave a 20vh empty strip below it */
+    margin-bottom: calc(20px - 20vh);
 }
 
 /* Default: Center all elements */
