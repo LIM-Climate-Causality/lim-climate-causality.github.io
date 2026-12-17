@@ -11,12 +11,12 @@ format:
     css: [theme.css, index.css]
 listing:
   id: news-listing
-  contents: images/news
+  contents:
+    - images/news/*/index.qmd     # full posts (one folder each)
+    - images/news/short-news.yml  # brief news
   sort: "date desc"
   max-items: 3
-  type: grid
----
-
+  type: default #grid
 ---
 
 # Climate Causality & Attribution

@@ -18,6 +18,8 @@ website:
     right:
       - href: index.qmd#about
         text: "About"
+      - href: index.qmd#news
+        text: "News"
       - href: index.qmd#research
         text: "Research"
       - href: index.qmd#projects
