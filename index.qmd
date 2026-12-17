@@ -85,8 +85,16 @@ We are a group of climate scientists at Leipzig University in Germany. The motiv
 ## Projects {#projects}
 
 ### Jun - Prof. Dr. Marlene Kretschmer
-
+<!--
 <ul style="margin: 0; padding-left: 0; list-style-position: outside; text-align: left;">
+-->
+<ul style="
+    display: inline-block;
+    margin: 0 auto;
+    padding-left: 0.3em;
+    list-style-position: outside;
+    text-align: left;
+">
 - [AC<sup>3</sup>: Arctic Amplification: Climate Relevant Atmospheric and Surface Processes and Feedback Mechanisms](https://ac3-tr.com)
 - [EXPECT: Towards an Integrated Capability to Explain and Predict Regional Climate Changes](https://expect-project.eu)
 - [XAIDA: eXtreme events: Artificial Intelligence for Detection and Attribution](https://xaida.eu)
@@ -94,8 +102,16 @@ We are a group of climate scientists at Leipzig University in Germany. The motiv
 
 
 ### Jun - Prof. Dr. Sebastian Sippel
-
+<!--
 <ul style="margin: 0; padding-left: 0; list-style-position: outside; text-align: left;">
+-->
+<ul style="
+    display: inline-block;
+    margin: 0 auto;
+    padding-left: 0.3em;
+    list-style-position: outside;
+    text-align: left;
+">
 - [CLIMXTREME: Climate Change and Extreme Events](https://www.climxtreme.de/index.html)
 - [XAIDA: eXtreme events: Artificial Intelligence for Detection and Attribution](https://xaida.eu)
 - [AI4PEX: Artificial Intelligence for enhanced representation of processes and extremes in Earth System Models](https://ai4pex.org)
