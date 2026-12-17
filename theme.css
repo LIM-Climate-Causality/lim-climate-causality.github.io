@@ -491,3 +491,9 @@ h1, h2, h3 {
     color: #712119;
     margin-right: 5px;
 }
+
+#quarto-content, .navbar .container-fluid {
+    max-width: 1400px;
+    margin-left: auto;
+    margin-right: auto;
+}
