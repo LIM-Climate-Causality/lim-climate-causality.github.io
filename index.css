@@ -8,12 +8,11 @@
     position: relative;
     top: -20vh;
     left: 0;
-    width: 100%;
-    max-width: 1400px; /* Match the site-wide max-width in theme.css */
+    width: 100%; /* Full page width (not limited by the 1400px content max-width) */
     height: 80vh; /* Adjust height as needed */
     clip-path: inset(20vh 0px 0px 0px); /* Crops 20% from the top */
 
-    margin: 0 auto; /* Centre the image */
+    margin: 0;
     padding: 0;
 
     margin-bottom: 20px; /* Adjust this value to reduce space below the image */
