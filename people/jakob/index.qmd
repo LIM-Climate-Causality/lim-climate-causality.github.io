@@ -74,16 +74,12 @@ My research focuses on statistical and machine learning method development for m
 <p>University College London (UCL), London, UK</p>
 </div>
 </div>
-</div>
-</div>
 
 <div class="timeline-item">
 <div class="timeline-date">2017 - 2020</div>
 <div class="timeline-content">
 <h3>BA Philosophy and Political Sciences</h3>
 <p>Freie Universität Berlin, Berlin, Germany</p>
-</div>
-</div>
 </div>
 </div>
 
@@ -94,6 +90,7 @@ My research focuses on statistical and machine learning method development for m
 <p>Technische Universität Berlin, Berlin, Germany</p>
 </div>
 </div>
+
 </div>
 </div>
 
