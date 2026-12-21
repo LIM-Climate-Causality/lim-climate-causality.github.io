@@ -1,10 +1,11 @@
 ---
-title: "End of Year Blogpost 2026"
-date: 2026-12-17
-description: "A look back at our group's highlights of 2026."
-draft: true
+title: "Wrap-up of ClimaCA's 2026 "
+date: 2026-11-17
+draft: false
 # image: cover.png        # optional: preview image for the news listing (place it in this folder)
 # author: "Name"          # optional
 # categories: [blog]      # optional
 ---
 
+
+Just another update ...

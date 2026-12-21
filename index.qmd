@@ -12,8 +12,8 @@ format:
 listing:
   id: news-listing
   contents:
-    - images/news/*/index.qmd     # full posts (one folder each)
-    - images/news/short-news.yml  # brief news
+    - news/*/index.qmd     # full posts (one folder each)
+    #- news/short-news.yml  # brief news
   sort: "date desc"
   max-items: 3
   type: default #grid

@@ -1,0 +1,11 @@
+---
+title: "Wrap-up of ClimaCA's 2026 "
+date: 2026-12-17
+draft: false
+# image: cover.png        # optional: preview image for the news listing (place it in this folder)
+# author: "Name"          # optional
+# categories: [blog]      # optional
+---
+
+
+2026 is coming to an end. Many exciting things have happened in our Climate Causality and Attribution groups. Here is a brief recap of what’s been going on:
