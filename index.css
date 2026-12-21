@@ -28,3 +28,55 @@ main {
     align-items: center; /* Center horizontally */
     text-align: center; /* Ensure text is centered */
 }
+
+/* Exception: news listing is left-aligned and uses the full content width */
+#listing-news-listing {
+    align-self: stretch;
+    text-align: left;
+}
+
+/* News entry layout:
+     date | title
+     text (full width, below)
+   Grid instead of Quarto's flex; .body is "dissolved" (display: contents)
+   so its children (title, text) can be placed in the grid directly. */
+#listing-news-listing div.quarto-post {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    column-gap: 1.5em;
+    row-gap: 0.3em;
+    align-items: baseline;
+}
+
+#listing-news-listing div.quarto-post .body {
+    display: contents;
+}
+
+#listing-news-listing div.quarto-post .metadata {
+    grid-column: 1;
+    grid-row: 1;
+    padding-bottom: 0;
+}
+
+#listing-news-listing div.quarto-post .listing-title {
+    grid-column: 2;
+    grid-row: 1;
+    margin: 0;
+}
+
+#listing-news-listing div.quarto-post .listing-description {
+    grid-column: 1 / -1;   /* span both columns */
+    grid-row: 2;
+}
+
+#listing-news-listing div.quarto-post .thumbnail {
+    grid-column: 1 / -1;
+    grid-row: 3;
+}
+
+/* Override centred rules from theme.css (e.g. .description) */
+#listing-news-listing .body,
+#listing-news-listing .description,
+#listing-news-listing .listing-title {
+    text-align: left;
+}

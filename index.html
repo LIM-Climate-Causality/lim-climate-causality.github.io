@@ -86,9 +86,9 @@ ul.task-list li input[type="checkbox"] {
     }
 
     const options = {
-      valueNames: [{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
+      valueNames: ['listing-date','listing-title','listing-author','listing-image','listing-description',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
       
-      searchColumns: [],
+      searchColumns: ["listing-date","listing-title","listing-author","listing-image","listing-description"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
@@ -294,7 +294,30 @@ window.Quarto = {
 <h2 data-anchor-id="news">News</h2>
 <div id="listing-news-listing" class="quarto-listing quarto-listing-container-default">
 <div class="list quarto-listing-default">
+<div class="quarto-post image-right" data-index="0" data-listing-date-sort="1797465600000" data-listing-file-modified-sort="1797855456607" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="28">
+<div class="thumbnail"><a href="./news/2026-12-end-of-year-blogpost/index.html" class="no-external-icon" aria-hidden="true" tabindex="-1">
 
+<div class="listing-item-img-placeholder card-img-top" >&nbsp;</div>
+
+</a></div>
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="./news/2026-12-end-of-year-blogpost/index.html" class="no-external-icon">Wrap-up of ClimaCA’s 2026</a>
+</h3>
+<div class="listing-description">
+<a href="./news/2026-12-end-of-year-blogpost/index.html" class="no-external-icon">
+2026 is coming to an end. Many exciting things have happened in our Climate Causality and Attribution groups. Here is a brief recap of what’s been going on:
+</a>
+</div>
+</div>
+<div class="metadata">
+<a href="./news/2026-12-end-of-year-blogpost/index.html" class="no-external-icon">
+<div class="listing-date">
+Dec 17, 2026
+</div>
+</a>
+</div>
+</div>
 </div>
 <div class="listing-no-matching d-none">No matching items</div>
 </div>
