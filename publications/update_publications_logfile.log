@@ -2041,3 +2041,124 @@ The following objects are masked from ‘package:base’:
  1 file changed, 22 insertions(+), 21 deletions(-)
 To github.com:LIM-Climate-Causality/lim-climate-causality.github.io.git
    bcad6b1..e02f17c  main -> main
+Script started at: Sun 27 Dec 23:00:01 CET 2026
+Already up to date.
+Using Rscript at: /usr/bin/Rscript
+[1] "/home/floer/R/x86_64-pc-linux-gnu-library/4.5"
+[2] "/usr/local/lib/R/site-library"                
+[3] "/usr/lib/R/site-library"                      
+[4] "/usr/lib/R/library"                           
+R version 4.5.3 (2026-03-11) 
+
+Attaching package: ‘dplyr’
+
+The following objects are masked from ‘package:stats’:
+
+    filter, lag
+
+The following objects are masked from ‘package:base’:
+
+    intersect, setdiff, setequal, union
+
+[main 9fee4ee] Weekly publications update: 2026-12-27 23:00:09
+ 99 files changed, 1 insertion(+), 29987 deletions(-)
+ delete mode 100644 _site/404.html
+ delete mode 100644 _site/custom_theme.scss
+ delete mode 100644 _site/images/404.png
+ delete mode 100644 _site/images/group_photo.jpg
+ delete mode 100644 _site/images/logos/logo_small.png
+ delete mode 100644 _site/images/logos/title_image.pdf
+ delete mode 100644 _site/images/logos/title_image.png
+ delete mode 100644 _site/images/people/ernest.jpg
+ delete mode 100644 _site/images/people/fiona.jpg
+ delete mode 100644 _site/images/people/florian.jpg
+ delete mode 100644 _site/images/people/frieder.jpeg
+ delete mode 100644 _site/images/people/frieder.jpg
+ delete mode 100644 _site/images/people/istvan.jpg
+ delete mode 100644 _site/images/people/johanna.jpg
+ delete mode 100644 _site/images/people/julia.jpg
+ delete mode 100644 _site/images/people/juliana.jpg
+ delete mode 100644 _site/images/people/julianna.jpg
+ delete mode 100644 _site/images/people/julius.jpg
+ delete mode 100644 _site/images/people/lina.jpg
+ delete mode 100644 _site/images/people/marina.jpg
+ delete mode 100644 _site/images/people/marlene.jpg
+ delete mode 100644 _site/images/people/onno.jpg
+ delete mode 100644 _site/images/people/peter.jpg
+ delete mode 100644 _site/images/people/philine.jpg
+ delete mode 100644 _site/images/people/richard.jpg
+ delete mode 100644 _site/images/people/sebastian.jpg
+ delete mode 100644 _site/images/people/sujata.jpg
+ delete mode 100644 _site/images/research/causality.jpg
+ delete mode 100644 _site/images/research/cmmvae_architecture.png
+ delete mode 100644 _site/images/research/extremes.jpg
+ delete mode 100644 _site/images/research/teleconnections.jpg
+ delete mode 100644 _site/impressum.html
+ delete mode 100644 _site/index.css
+ delete mode 100644 _site/index.html
+ delete mode 100644 _site/listings.json
+ delete mode 100644 _site/people/ernest/index.html
+ delete mode 100644 _site/people/fiona/index.html
+ delete mode 100644 _site/people/florian/index.html
+ delete mode 100644 _site/people/frieder/index.html
+ delete mode 100644 _site/people/istvan/index.html
+ delete mode 100644 _site/people/johanna/index.html
+ delete mode 100644 _site/people/julia/index.html
+ delete mode 100644 _site/people/juliana/index.html
+ delete mode 100644 _site/people/julianna/index.html
+ delete mode 100644 _site/people/julius/index.html
+ delete mode 100644 _site/people/lina/index.html
+ delete mode 100644 _site/people/marina/index.html
+ delete mode 100644 _site/people/marlene/index.html
+ delete mode 100644 _site/people/peter/index.html
+ delete mode 100644 _site/people/philine/index.html
+ delete mode 100644 _site/people/richard/index.html
+ delete mode 100644 _site/people/sebastian/index.html
+ delete mode 100644 _site/people/sujata/index.html
+ delete mode 100644 _site/publications/example_publication/index.html
+ delete mode 100644 _site/publications/index.html
+ delete mode 100644 _site/publications/software/index.html
+ delete mode 100644 _site/research/causality/causality.png
+ delete mode 100644 _site/research/causality/index.html
+ delete mode 100644 _site/research/detection_and_attribution/DA.png
+ delete mode 100644 _site/research/detection_and_attribution/index.html
+ delete mode 100644 _site/research/extremes/index.html
+ delete mode 100644 _site/research/extremes/prediction.png
+ delete mode 100644 _site/research/impacts/index.html
+ delete mode 100644 _site/research/impacts/regional.png
+ delete mode 100644 _site/research/machine_learning/RMM.png
+ delete mode 100644 _site/research/machine_learning/index.html
+ delete mode 100644 _site/research/machine_learning/stnn.png
+ delete mode 100644 _site/research/teleconnections/index.html
+ delete mode 100644 _site/research/teleconnections/teleconnections.png
+ delete mode 100644 _site/robots.txt
+ delete mode 100644 _site/search.json
+ delete mode 100644 _site/site_libs/bootstrap/bootstrap-d86b211af3fbb4c43edf484ff02afb74.min.css
+ delete mode 100644 _site/site_libs/bootstrap/bootstrap-fd193016ac6a821e7a41ac562f59f69e.min.css
+ delete mode 100644 _site/site_libs/bootstrap/bootstrap-icons.css
+ delete mode 100644 _site/site_libs/bootstrap/bootstrap-icons.woff
+ delete mode 100644 _site/site_libs/bootstrap/bootstrap.min.css
+ delete mode 100644 _site/site_libs/bootstrap/bootstrap.min.js
+ delete mode 100644 _site/site_libs/clipboard/clipboard.min.js
+ delete mode 100644 _site/site_libs/quarto-html/popper.min.js
+ delete mode 100644 _site/site_libs/quarto-html/quarto-syntax-highlighting-2f5df379a58b258e96c21c0638c20c03.css
+ delete mode 100644 _site/site_libs/quarto-html/quarto-syntax-highlighting-e26003cea8cd680ca0c55a263523d882.css
+ delete mode 100644 _site/site_libs/quarto-html/quarto-syntax-highlighting.css
+ delete mode 100644 _site/site_libs/quarto-html/quarto.js
+ delete mode 100644 _site/site_libs/quarto-html/tippy.css
+ delete mode 100644 _site/site_libs/quarto-html/tippy.umd.min.js
+ delete mode 100644 _site/site_libs/quarto-listing/list.min.js
+ delete mode 100644 _site/site_libs/quarto-listing/quarto-listing.js
+ delete mode 100644 _site/site_libs/quarto-nav/quarto-nav.js
+ delete mode 100644 _site/site_libs/quarto-search/autocomplete.umd.js
+ delete mode 100644 _site/site_libs/quarto-search/fuse.min.js
+ delete mode 100644 _site/site_libs/quarto-search/quarto-search.js
+ delete mode 100644 _site/sitemap.xml
+ delete mode 100644 _site/tenders/index.html
+ delete mode 100644 _site/tenders/jobs/example_job/index.html
+ delete mode 100644 _site/tenders/jobs/example_job/job_example.jpg
+ delete mode 100644 _site/tenders/theses/example_thesis/index.html
+ delete mode 100644 _site/tenders/theses/example_thesis/thesis_example.jpg
+ delete mode 100644 _site/theme.css
+To github.com:LIM-Climate-Causality/lim-climate-causality.github.io.git
+   3672d43..9fee4ee  main -> main
